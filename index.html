@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkShorty | Free URL Shortener</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <header>
+            <i class="fas fa-link logo-icon"></i>
+            <h1>Link<span>Shorty</span></h1>
+            <p>Shorten your long links in seconds.</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-wrapper">
+                <i class="fas fa-globe"></i>
+                <input type="url" id="url-input" placeholder="Paste your long URL here...">
+            </div>
+            <button id="shorten-btn">Shorten URL <i class="fas fa-magic"></i></button>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Shortening...</p>
+        </div>
+
+        <!-- Result Section -->
+        <div class="result-section" id="result-section">
+            <div class="result-card">
+                <span id="short-url">https://tinyurl.com/example</span>
+                <button id="copy-btn"><i class="far fa-copy"></i> Copy</button>
+            </div>
+        </div>
+
+        <!-- History Section -->
+        <div class="history-section">
+            <h3><i class="fas fa-history"></i> Recent Links</h3>
+            <ul id="history-list">
+                <!-- History items will be added here -->
+                <li class="empty-history">No recent links found.</li>
+            </ul>
+            <button id="clear-history" class="text-btn">Clear History</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
